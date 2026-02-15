@@ -20,7 +20,7 @@
 (def custom-js
   "CDN address of a pre-built JS bundle for Clerk with support for all of this
   library's viewers."
-  "https://raw.githubusercontent.com/perceptual-ai/emmy-viewers/clerk-0.18-compat/.clerk/shadow-cljs/main.js")
+  "https://cdn.jsdelivr.net/gh/perceptual-ai/emmy-viewers@clerk-0.18-compat/.clerk/shadow-cljs/main.js")
 
 ;; ## Viewers
 ;;
